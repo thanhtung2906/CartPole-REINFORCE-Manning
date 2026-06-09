@@ -1,0 +1,9 @@
+numpy
+matplotlib
+torch
+torchvision
+gymnasium[classic-control,atari]
+scipy
+pandas
+scikit-learn
+pillow
