@@ -1,4 +1,4 @@
-# Đồ án: Huấn luyện Agent CartPole bằng thuật toán REINFORCE
+Agent CartPole bằng thuật toán REINFORCE
 
 Triển khai thuật toán **Policy Gradient (REINFORCE)** để tối ưu hóa chiến lược điều khiển cho bài toán giữ thăng bằng thanh gỗ **CartPole-v1** sử dụng thư viện `Gymnasium`.
 
